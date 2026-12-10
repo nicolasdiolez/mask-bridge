@@ -42,7 +42,7 @@ Intel Macs and the cloud-based Lightroom are not supported.
 
 ## Install
 
-1. Get the archive for your system at [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge): pay what you want, from €0. The macOS engine is signed and notarized by Apple. Each version's SHA-256 checksums are listed in its [release notes](https://github.com/nicolasdiolez/mask-bridge/releases).
+1. Download the archive for your system, free, from the [latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest): `MaskBridge_v…_macOS.zip` or `MaskBridge_v…_Windows.zip`. The macOS engine is signed and notarized by Apple. The SHA-256 checksums of each archive are listed in its release notes.
    You can also build Mask Bridge yourself from this repository (see [BUILDING.md](BUILDING.md)).
 2. Unzip it and move `MaskBridge.lrplugin` to a folder you keep.
 3. In Lightroom Classic: **File › Plug-in Manager › Add**, then choose `MaskBridge.lrplugin`.
@@ -77,7 +77,9 @@ Bug reports with your system, Lightroom version, steps and the Mask Bridge log a
 
 ## Support the project
 
-Mask Bridge is free and open source. Ready-to-install builds are pay what you want, from €0, at [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge): if the plugin saves you time, choosing a price there supports its development. Each new version is added to your Lemon Squeezy order (My Orders). If you bought an earlier, paid version, download 1.2.0 from the same page, from €0.
+Mask Bridge is free and open source, and so are its ready-to-install builds. If the plugin saves you time, you can support its development with a donation at [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), the page the **Support Mask Bridge** button opens.
+
+If you bought an earlier, paid version (1.0 or 1.1): those versions check their licence with Lemon Squeezy, which stops on 31 March 2027. Install 1.2.0 or later from the [releases](https://github.com/nicolasdiolez/mask-bridge/releases/latest) before then; it needs no key.
 
 ## License
 

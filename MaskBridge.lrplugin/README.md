@@ -50,7 +50,8 @@ Mask Bridge is **free and open source** under the MIT license. There is no accou
 - **No key, no account:** every feature works as soon as the plugin is installed
 - **Local and offline:** photos and masks never leave your computer
 - **Source code:** [github.com/nicolasdiolez/mask-bridge](https://github.com/nicolasdiolez/mask-bridge)
-- **Download:** ready-to-install builds at [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), pay what you want from €0; the **Support Mask Bridge** button in the Dashboard opens that page
+- **Download:** ready-to-install builds, free, in the [GitHub releases](https://github.com/nicolasdiolez/mask-bridge/releases/latest)
+- **Support:** the **Support Mask Bridge** button in the Dashboard opens [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), where you can make a donation
 - **Build it yourself:** see BUILDING.md in the source repository
 
 ## Requirements
