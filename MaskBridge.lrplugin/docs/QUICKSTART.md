@@ -8,7 +8,7 @@
 
 Mask Bridge is free and open source (MIT license): no license key, no activation, no account.
 
-1. Go to **[nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge)**: ready-to-install builds are pay what you want, from €0. The source code is on [GitHub](https://github.com/nicolasdiolez/mask-bridge).
+1. Open the **[latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest)** on GitHub: ready-to-install builds are free. The source code is in the same repository.
 2. Download `MaskBridge_v1.2.0_macOS.zip` or `MaskBridge_v1.2.0_Windows.zip`
 
 ---
