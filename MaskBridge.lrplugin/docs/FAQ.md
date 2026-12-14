@@ -200,11 +200,15 @@ No. The AI engine runs on your computer and only answers Lightroom, on `127.0.0.
 
 ### How can I support Mask Bridge?
 
-The **Support Mask Bridge** button in the Dashboard, also in **File > Plug-in Manager**, opens [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), where ready-to-install builds are pay what you want, from €0: choosing a price supports the project. The source code stays free on [GitHub](https://github.com/nicolasdiolez/mask-bridge).
+The **Support Mask Bridge** button in the Dashboard, also in **File > Plug-in Manager**, opens [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), where you can support the project with a donation. Mask Bridge itself, its source code and its ready-to-install builds stay free on [GitHub](https://github.com/nicolasdiolez/mask-bridge).
 
 ### How do I get a new version?
 
-Open your order from the confirmation e-mail, or sign in to Lemon Squeezy's [My Orders](https://app.lemonsqueezy.com/my-orders) page with the e-mail you used: new versions are added to your existing order, at no extra cost. To be told about new versions, watch the repository's releases on [GitHub](https://github.com/nicolasdiolez/mask-bridge/releases). Then follow [Updating from an earlier version](INSTALL.md#updating-from-an-earlier-version).
+Download it from the [latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest) on GitHub. To be told about new versions, watch the repository's releases (**Watch › Custom › Releases**). Then follow [Updating from an earlier version](INSTALL.md#updating-from-an-earlier-version).
+
+### I bought Mask Bridge 1.0 or 1.1. What changes?
+
+Those versions check their licence key with Lemon Squeezy, which stops all service on 31 March 2027. After that date they can stop working at any time, at the latest seven days after their last licence check. Install 1.2.0 or later: it is free and needs no key. Lemon Squeezy orders and download links will no longer be available after that date.
 
 ---
 

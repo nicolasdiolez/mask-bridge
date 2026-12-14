@@ -35,7 +35,7 @@ MaskBridgeConfig.DEFAULT_JPEG_QUALITY = 90
 -- =============================================================================
 -- URLs
 -- =============================================================================
--- "Support Mask Bridge" page: ready-to-install builds, pay what you want from 0. A redirect
+-- "Support Mask Bridge" page: donations and links to the downloads. A redirect
 -- on nicolasdiolez.com: its target can change without a new plugin release.
 MaskBridgeConfig.SUPPORT_URL = "https://nicolasdiolez.com/maskbridge"
 -- Source code, MIT licence.

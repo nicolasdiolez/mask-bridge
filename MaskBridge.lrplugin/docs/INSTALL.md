@@ -24,7 +24,7 @@ Windows HD processing can use substantially more memory than Standard. In the Wi
 
 Mask Bridge is free and open source under the MIT license: no license key, no activation, no account.
 
-- **Ready-to-install builds**: [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge), pay what you want, from €0
+- **Ready-to-install builds**: free, in the [latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest) on GitHub
 - **Source code**: [github.com/nicolasdiolez/mask-bridge](https://github.com/nicolasdiolez/mask-bridge), to build Mask Bridge yourself
 - **Checksums**: the SHA-256 of each archive is listed in its [release notes](https://github.com/nicolasdiolez/mask-bridge/releases)
 
@@ -34,7 +34,7 @@ Mask Bridge is free and open source under the MIT license: no license key, no ac
 
 ### Step 1: Download
 
-Download `MaskBridge_v1.2.0_macOS.zip` from [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge).
+Download `MaskBridge_v1.2.0_macOS.zip` from the [latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest).
 
 ### Step 2: Extract and copy
 
@@ -72,7 +72,7 @@ The plugin binary is **signed and notarized by Apple** (Developer ID: Nicolas Di
 
 ### Step 1: Download
 
-Download `MaskBridge_v1.2.0_Windows.zip` from [nicolasdiolez.com/maskbridge](https://nicolasdiolez.com/maskbridge).
+Download `MaskBridge_v1.2.0_Windows.zip` from the [latest release](https://github.com/nicolasdiolez/mask-bridge/releases/latest).
 
 ### Step 2: Extract and copy
 
